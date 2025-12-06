@@ -1,0 +1,21 @@
+DSD Final Project Scores
+Student ID: B11901033, B11901092, B11901112
+1. BrPred
+(1) Total execution cycles of given I_mem_BrPred: 1754.9 ns
+(2) Total execution cycles of given I_mem_hasHazard: 8114.4 ns
+(3) Clock cycle for post-syn simulation (cycle in testbench, not cycle in sdc) (ns): 3.22
+
+2. Compressed instructions
+(1) Total Simulation Time of given I_mem_compression (ns):1848.28 ns
+(2) Clock cycle for post-syn simulation (cycle in testbench, not cycle in sdc) (ns): 3.22
+
+3. Multiplication instructions
+(1) Total Simulation Time of given Mul/I_mem (ns):1403.92 ns
+(2) Clock cycle for post-syn simulation (cycle in testbench, not cycle in sdc) (ns): 3.22
+
+4. Q_sort & Conv
+(1) Area (um2):511594.661696
+(2) Total Simulation Time of Q_Sort (ns): 276891.020
+(3) Total Simulation Time of Conv (ns): 42916.160
+(3) Area*Total Simulation Time Q_Sort*Total Simulation Time of Conv (um2 * ns): 6.0793301749 * 10^15
+(4) Clock cycle for post-syn simulation (cycle in testbench, not cycle in sdc) (ns): 3.22
